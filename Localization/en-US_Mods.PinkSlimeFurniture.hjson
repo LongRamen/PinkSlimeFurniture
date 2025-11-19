@@ -1,0 +1,116 @@
+Items: {
+	PinkSlimeBathtub: {
+		DisplayName: Pink Slime Bathtub
+		Tooltip: ""
+	}
+
+	PinkSlimeBed: {
+		DisplayName: Pink Slime Bed
+		Tooltip: ""
+	}
+
+	PinkSlimeBlockWall: {
+		DisplayName: Pink Slime Block Wall
+		Tooltip: ""
+	}
+
+	PinkSlimeBookcase: {
+		DisplayName: Pink Slime Bookcase
+		Tooltip: ""
+	}
+
+	PinkSlimeCandelabra: {
+		DisplayName: Pink Slime Candelabra
+		Tooltip: ""
+	}
+
+	PinkSlimeCandle: {
+		DisplayName: Pink Slime Candle
+		Tooltip: ""
+	}
+
+	PinkSlimeChair: {
+		DisplayName: Pink Slime Chair
+		Tooltip: ""
+	}
+
+	PinkSlimeChandelier: {
+		DisplayName: Pink Slime Chandelier
+		Tooltip: ""
+	}
+
+	PinkSlimeChest: {
+		DisplayName: Pink Slime Chest
+		Tooltip: ""
+	}
+
+	PinkSlimeClock: {
+		DisplayName: Pink Slime Clock
+		Tooltip: ""
+	}
+
+	PinkSlimeDoor: {
+		DisplayName: Pink Slime Door
+		Tooltip: ""
+	}
+
+	PinkSlimeDresser: {
+		DisplayName: Pink Slime Dresser
+		Tooltip: ""
+	}
+
+	PinkSlimeLamp: {
+		DisplayName: Pink Slime Lamp
+		Tooltip: ""
+	}
+
+	PinkSlimeLantern: {
+		DisplayName: Pink Slime Lantern
+		Tooltip: ""
+	}
+
+	PinkSlimePiano: {
+		DisplayName: Pink Slime Piano
+		Tooltip: ""
+	}
+
+	PinkSlimePlatform: {
+		DisplayName: Pink Slime Platform
+		Tooltip: ""
+	}
+
+	PinkSlimeSink: {
+		DisplayName: Pink Slime Sink
+		Tooltip: ""
+	}
+
+	PinkSlimeSofa: {
+		DisplayName: Pink Slime Sofa
+		Tooltip: ""
+	}
+
+	PinkSlimeTable: {
+		DisplayName: Pink Slime Table
+		Tooltip: ""
+	}
+
+	PinkSlimeToilet: {
+		DisplayName: Pink Slime Toilet
+		Tooltip: ""
+	}
+
+	PinkSlimeWorkBench: {
+		DisplayName: Pink Slime Work Bench
+		Tooltip: ""
+	}
+
+	TrappedPinkSlimeChest: {
+		DisplayName: Trapped Pink Slime Chest
+		Tooltip: ""
+	}
+}
+
+Tiles: {
+	PinkSlimeChest.MapEntry: Pink Slime Chest
+	PinkSlimeDresser.MapEntry: Pink Slime Dresser
+}

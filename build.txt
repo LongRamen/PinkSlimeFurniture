@@ -1,0 +1,5 @@
+displayName = Pink Slime Furniture
+author = LongRamen
+version = 1.0
+includeSource = true
+weakReferences = TwentyFourHourWatch@1.0.1

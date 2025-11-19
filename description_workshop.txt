@@ -1,0 +1,33 @@
+[h1]Pink Slime Furniture[/h1]
+
+Ever find it weird that Slime Blocks have a furniture set but Pink Slime Blocks don't?
+
+This mod adds a Pink Slime furniture set based off the vanilla Slime furniture.
+
+[h3]New Items:[/h3]
+[list]
+[*] Pink Slime Platform
+[*] Pink Slime Block Wall
+[*] Pink Slime Bathtub
+[*] Pink Slime Bed
+[*] Pink Slime Bookcase
+[*] Pink Slime Candelabra
+[*] Pink Slime Candle
+[*] Pink Slime Chair
+[*] Pink Slime Chandelier
+[*] Pink Slime Chest
+[*] Trapped Pink Slime Chest
+[*] Pink Slime Clock
+[*] Pink Slime Door
+[*] Pink Slime Dresser
+[*] Pink Slime Lamp
+[*] Pink Slime Lantern
+[*] Pink Slime Piano
+[*] Pink Slime Sink
+[*] Pink Slime Sofa
+[*] Pink Slime Table
+[*] Pink Slime Toilet
+[*] Pink Slime Work Bench
+[/list]
+
+All items are crafted in the same way as their vanilla equivalents, with Pink Slime Blocks instead of Slime Blocks.

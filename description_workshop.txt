@@ -31,3 +31,5 @@ This mod adds a Pink Slime furniture set based off the vanilla Slime furniture.
 [/list]
 
 All items are crafted in the same way as their vanilla equivalents, with Pink Slime Blocks instead of Slime Blocks.
+
+Github: https://github.com/LongRamen/PinkSlimeFurniture
